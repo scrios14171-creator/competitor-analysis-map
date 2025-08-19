@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8a5d7ce7b74cc045a40bd1849783df5b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8a5d7ce7b74cc045a40bd1849783df5b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8a5d7ce7b74cc045a40bd1849783df5b = L.map(
+                "map_8a5d7ce7b74cc045a40bd1849783df5b",
+                {
+                    center: [43.4, 11.0],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 8,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_951b298a08e09cccf3a2c56cd46f5463 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_8a5d7ce7b74cc045a40bd1849783df5b);
+        
+    
+            var marker_e8f2d1632df55fb8a2cff383f8551549 = L.marker(
+                [43.5535, 11.2534],
+                {}
+            ).addTo(map_8a5d7ce7b74cc045a40bd1849783df5b);
+        
+    
+            var icon_2db0bb83b55102f1c24cd5e9ef39eeec = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_e8f2d1632df55fb8a2cff383f8551549.setIcon(icon_2db0bb83b55102f1c24cd5e9ef39eeec);
+        
+    
+        var popup_ccb9e4e68e2a7530f4d69471b6fad96c = L.popup({"maxWidth": 450});
+
+        
+            var html_0cddd0467187f8a246c71b22bba19785 = $(`<div id="html_0cddd0467187f8a246c71b22bba19785" style="width: 100.0%; height: 100.0%;">         <b>Address:</b> Spicciano Street, 7, Barberino Tavarnelle, Italy<br>         <b>Distances:</b> Firenze: 47 mins (34 km), Pisa: 1h20 (85 km)<br>         <b>Inventory:</b> 50 rooms (32 Rooms + 18 Suites) + 2 villas on 740 acres<br><br>         <b>Experiences:</b> Guided tours, wine & olive oil tasting, truffle hunting, horse riding, hot air balloon, cooking & gelato classes, cycling, shopping, stargazing, cheese tasting, Vespa & vintage car tours, ceramics<br>         <b>Kids Club:</b> None (playground available)<br>         <b>Golf:</b> Nearby access only<br><br>         <b>Packages:</b> 10% off w/ resort credit, COMO Early Bird, Extend COMO Feeling, Tuscan Road Trip, Opera & Opulence, Palio di Siena Exclusive, COMO Shambhala wellness<br><br>         <b>Pricing:</b> Rooms €800–1500, Suites €900–2200, Top Suites €2000–2500<br><br>         <b>Target Segment:</b> Luxury wellness & culture travelers, couples, families<br>         <b>Affiliations:</b> COMO Hotels & Resorts, Mr & Mrs Smith, Virtuoso, TLC         </div>`)[0];
+            popup_ccb9e4e68e2a7530f4d69471b6fad96c.setContent(html_0cddd0467187f8a246c71b22bba19785);
+        
+
+        marker_e8f2d1632df55fb8a2cff383f8551549.bindPopup(popup_ccb9e4e68e2a7530f4d69471b6fad96c)
+        ;
+
+        
+    
+    
+            marker_e8f2d1632df55fb8a2cff383f8551549.bindTooltip(
+                `<div>
+                     COMO Castello del Nero
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2f519a044b1cc77d6b841cf2da0c2d3f = L.marker(
+                [43.1039, 11.489],
+                {}
+            ).addTo(map_8a5d7ce7b74cc045a40bd1849783df5b);
+        
+    
+            var icon_aacdcaafc4c4cec5fdb0dc6a8e9e5808 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2f519a044b1cc77d6b841cf2da0c2d3f.setIcon(icon_aacdcaafc4c4cec5fdb0dc6a8e9e5808);
+        
+    
+        var popup_49d1e70b2bcd5a4cfbcff30abe0cb038 = L.popup({"maxWidth": 450});
+
+        
+            var html_02af8af7cf88abe19c34fd42a4df3127 = $(`<div id="html_02af8af7cf88abe19c34fd42a4df3127" style="width: 100.0%; height: 100.0%;">         <b>Address:</b> 53024 Castiglione del Bosco, Province di Siena<br>         <b>Distances:</b> Firenze: 2h (110 km), Pisa: 2h34 (158 km)<br>         <b>Inventory:</b> 90 rooms (42 suites + 11 villas) on 5000 acres<br><br>         <b>Experiences:</b> Golf, tennis, horseback riding, archery, hiking, cultural tours, wine tasting, cooking classes, truffle hunting, themed dinners, yoga, Ferrari driving, stargazing<br>         <b>Kids Club:</b> Rosewood Explorers with eco & cultural workshops<br>         <b>Golf:</b> 18-hole course designed by Tom Weiskopf<br><br>         <b>Packages:</b> Summer at Rosewood, Spring Getaway, Palio di Siena package, Truffle Hunting Experience, Golf Cup<br><br>         <b>Pricing:</b> Rooms €1400–4500, Villas €5500–25,000<br><br>         <b>Target Segment:</b> Ultra-luxury leisure, honeymooners, HNW families, wine & golf lovers<br>         <b>Affiliations:</b> Rosewood Hotels, Virtuoso, TLN, Signature         </div>`)[0];
+            popup_49d1e70b2bcd5a4cfbcff30abe0cb038.setContent(html_02af8af7cf88abe19c34fd42a4df3127);
+        
+
+        marker_2f519a044b1cc77d6b841cf2da0c2d3f.bindPopup(popup_49d1e70b2bcd5a4cfbcff30abe0cb038)
+        ;
+
+        
+    
+    
+            marker_2f519a044b1cc77d6b841cf2da0c2d3f.bindTooltip(
+                `<div>
+                     Rosewood Castiglion del Bosco
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2ba47ff69882ff2c496b9e136282ef00 = L.marker(
+                [43.1545, 11.2845],
+                {}
+            ).addTo(map_8a5d7ce7b74cc045a40bd1849783df5b);
+        
+    
+            var icon_c2fc62ea0f1879f7810485e5634937d4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_2ba47ff69882ff2c496b9e136282ef00.setIcon(icon_c2fc62ea0f1879f7810485e5634937d4);
+        
+    
+        var popup_6c6b21f88c04f02f49a61eae1f539c0d = L.popup({"maxWidth": 450});
+
+        
+            var html_4b2c7bbc196818db752bc3af918f3431 = $(`<div id="html_4b2c7bbc196818db752bc3af918f3431" style="width: 100.0%; height: 100.0%;">         <b>Address:</b> Località Palazzetto, 110, 53012 Palazzetto SI<br>         <b>Distances:</b> Firenze: 1h30 (93 km), Pisa: 2h03 (160 km)<br>         <b>Inventory:</b> 22 suites + 8 villa-style suites on 200–300 acres<br><br>         <b>Experiences:</b> Farm-to-table dining, spa, cooking & wine classes, truffle hunting, hot air balloon, private plane tours, horseback riding<br>         <b>Kids Club:</b> Playground + babysitting<br>         <b>Golf:</b> Nearby only<br><br>         <b>Packages:</b> Serenade of Love, Harmony & Renewal, Honeymoon specials<br><br>         <b>Pricing:</b> Rooms €985–1200, Suites €1500–3800, Pool Suites €2800–5600<br><br>         <b>Target Segment:</b> Intimate upscale couples, wellness & culinary travelers<br>         <b>Affiliations:</b> Independent, Mr & Mrs Smith, Five Star Alliance         </div>`)[0];
+            popup_6c6b21f88c04f02f49a61eae1f539c0d.setContent(html_4b2c7bbc196818db752bc3af918f3431);
+        
+
+        marker_2ba47ff69882ff2c496b9e136282ef00.bindPopup(popup_6c6b21f88c04f02f49a61eae1f539c0d)
+        ;
+
+        
+    
+    
+            marker_2ba47ff69882ff2c496b9e136282ef00.bindTooltip(
+                `<div>
+                     Borgo Santo Pietro
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b47629668cdfa5ea4418f326de17545d = L.marker(
+                [43.4178, 10.9343],
+                {}
+            ).addTo(map_8a5d7ce7b74cc045a40bd1849783df5b);
+        
+    
+            var icon_51451e4652a0d1dee470f3ce738cb7ab = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_b47629668cdfa5ea4418f326de17545d.setIcon(icon_51451e4652a0d1dee470f3ce738cb7ab);
+        
+    
+        var popup_b5f561b3e4aab7d6002744cc210e41c7 = L.popup({"maxWidth": 450});
+
+        
+            var html_1b50f946d476eece6ab16089ef7292f0 = $(`<div id="html_1b50f946d476eece6ab16089ef7292f0" style="width: 100.0%; height: 100.0%;">         <b>Address:</b> Loc. Pignano, 56048 Pignano (near Volterra)<br>         <b>Distances:</b> Firenze: 1h15 (70 km), Pisa: 1h10 (75 km)<br>         <b>Inventory:</b> 14 rooms, 12 maisonettes, 8 villas on 750 acres<br><br>         <b>Experiences:</b> Hiking, biking, horseback riding, yoga, honey & herb tours, art workshops, farm-to-table, wine & truffle experiences<br>         <b>Kids Club:</b> Montessori/Steiner inspired free kids club<br>         <b>Golf:</b> Adjacent 9-hole course<br><br>         <b>Packages:</b> Mr & Mrs Smith exclusives, Five Star Signature perks, Ensemble benefits<br><br>         <b>Pricing:</b> Rooms €400–800, Suites €600–1800, Villas €1200–4000<br><br>         <b>Target Segment:</b> Eco-luxury, families, couples, art & nature travelers<br>         <b>Affiliations:</b> Independent, Mr & Mrs Smith, Five Star Alliance         </div>`)[0];
+            popup_b5f561b3e4aab7d6002744cc210e41c7.setContent(html_1b50f946d476eece6ab16089ef7292f0);
+        
+
+        marker_b47629668cdfa5ea4418f326de17545d.bindPopup(popup_b5f561b3e4aab7d6002744cc210e41c7)
+        ;
+
+        
+    
+    
+            marker_b47629668cdfa5ea4418f326de17545d.bindTooltip(
+                `<div>
+                     Borgo Pignano
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d181fe30e1f62dfde001c8a1399c392c = L.marker(
+                [43.318, 11.0435],
+                {}
+            ).addTo(map_8a5d7ce7b74cc045a40bd1849783df5b);
+        
+    
+            var icon_4ed81a3cd9c58bcb825af788dfe2ee85 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_d181fe30e1f62dfde001c8a1399c392c.setIcon(icon_4ed81a3cd9c58bcb825af788dfe2ee85);
+        
+    
+        var popup_fe60243e455296ef9e1d919a0cc8b9f6 = L.popup({"maxWidth": 450});
+
+        
+            var html_30aaab566e6164a462411721694298d1 = $(`<div id="html_30aaab566e6164a462411721694298d1" style="width: 100.0%; height: 100.0%;">         <b>Address:</b> Località Querceto, 53031 Casole d'Elsa, Siena<br>         <b>Distances:</b> Firenze: 1h10 (69 km), Pisa: 1h30 (108 km)<br>         <b>Inventory:</b> 39 suites + 2 villas on 4200 acres<br><br>         <b>Experiences:</b> Wine tasting, truffle hunting, cooking, yoga, hiking, cocktail classes, cultural tours<br>         <b>Kids Club:</b> No formal club, family-friendly amenities<br>         <b>Golf:</b> Nearby (20 mins)<br><br>         <b>Packages:</b> Early Escape, Suite Life, Grand Tour, Belmond Gift Card<br><br>         <b>Pricing:</b> Suites €890–6000, Villas up to €20,800<br><br>         <b>Target Segment:</b> Heritage-seeking luxury travelers, couples, families, cultural explorers<br>         <b>Affiliations:</b> Belmond (LVMH)         </div>`)[0];
+            popup_fe60243e455296ef9e1d919a0cc8b9f6.setContent(html_30aaab566e6164a462411721694298d1);
+        
+
+        marker_d181fe30e1f62dfde001c8a1399c392c.bindPopup(popup_fe60243e455296ef9e1d919a0cc8b9f6)
+        ;
+
+        
+    
+    
+            marker_d181fe30e1f62dfde001c8a1399c392c.bindTooltip(
+                `<div>
+                     Castello di Casole (Belmond)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_31f1b6ff4614304bbe83ce0795303a2d = L.marker(
+                [43.5525, 10.8506],
+                {}
+            ).addTo(map_8a5d7ce7b74cc045a40bd1849783df5b);
+        
+    
+            var icon_d1cfb402bc031baf5b31e2c04c959f35 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_31f1b6ff4614304bbe83ce0795303a2d.setIcon(icon_d1cfb402bc031baf5b31e2c04c959f35);
+        
+    
+        var popup_a6e7a15cc1faaebf2c70e629032b0018 = L.popup({"maxWidth": 450});
+
+        
+            var html_5515d21257007d48c8d5cb16395db5b4 = $(`<div id="html_5515d21257007d48c8d5cb16395db5b4" style="width: 100.0%; height: 100.0%;">         <b>Address:</b> Castelfalfi Estate, Montaione, Italy<br>         <b>Distances:</b> Firenze: 1h (60 km), Pisa: 50 mins (55 km)<br>         <b>Inventory:</b> 146 rooms + villas across 2700 acres<br><br>         <b>Experiences:</b> Golf (27 holes), wellness spa, kids programs, cooking classes, truffle hunts, vineyard tours, cycling<br>         <b>Kids Club:</b> Yes<br>         <b>Golf:</b> Full golf resort<br><br>         <b>Target Segment:</b> Families, couples, MICE, weddings, wellness travelers<br>         <b>Affiliations:</b> Independent luxury resort         </div>`)[0];
+            popup_a6e7a15cc1faaebf2c70e629032b0018.setContent(html_5515d21257007d48c8d5cb16395db5b4);
+        
+
+        marker_31f1b6ff4614304bbe83ce0795303a2d.bindPopup(popup_a6e7a15cc1faaebf2c70e629032b0018)
+        ;
+
+        
+    
+    
+            marker_31f1b6ff4614304bbe83ce0795303a2d.bindTooltip(
+                `<div>
+                     Castelfalfi
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
